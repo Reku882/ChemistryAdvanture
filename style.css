@@ -1,0 +1,156 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient to bottom right, #89f7fe, #66a6ff; /* สีฟ้าอ่อนไล่ระดับ */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.game-container {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    padding: 30px 40px;
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+h1 {
+    color: #4CAF50; /* สีเขียว */
+    margin-bottom: 25px;
+    font-size: 2.2em;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #FF5722; /* สีส้ม */
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: block;
+}
+
+#start-screen p, #win-screen p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: #4CAF50; /* สีเขียว */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.option-button {
+    background-color: #2196F3; /* สีน้ำเงิน */
+    display: block;
+    width: calc(100% - 20px); /* Adjust for margin */
+    margin: 15px auto;
+    text-align: left;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.option-button:hover {
+    background-color: #1976D2;
+}
+
+#boss-image {
+    width: 150px;
+    height: 150px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 20px auto;
+    border-radius: 50%;
+    border: 3px solid #ddd;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Boss specific images (for visual flair) */
+#boss-image.alkane-overlord { background-image: url('https://via.placeholder.com/150/FFEB3B/000000?text=Alkane'); background-color: #FFEB3B;} /* เหลือง */
+#boss-image.alkene-queen { background-image: url('https://via.placeholder.com/150/FF9800/000000?text=Alkene'); background-color: #FF9800;} /* ส้ม */
+#boss-image.alkyne-master { background-image: url('https://via.placeholder.com/150/9C27B0/FFFFFF?text=Alkyne'); background-color: #9C27B0;} /* ม่วง */
+#boss-image.alcohol-lord { background-image: url('https://via.placeholder.com/150/4CAF50/FFFFFF?text=Alcohol'); background-color: #4CAF50;} /* เขียว */
+#boss-image.carboxylic-emperor { background-image: url('https://via.placeholder.com/150/F44336/FFFFFF?text=Carboxylic'); background-color: #F44336;} /* แดง */
+
+
+#boss-dialogue {
+    font-style: italic;
+    margin-bottom: 20px;
+    color: #555;
+    font-size: 1.1em;
+}
+
+#feedback-message {
+    font-weight: bold;
+    margin-top: 20px;
+    min-height: 20px; /* เพื่อป้องกันการเลื่อนของ UI */
+}
+
+#feedback-message.correct {
+    color: #4CAF50; /* เขียว */
+}
+
+#feedback-message.incorrect {
+    color: #F44336; /* แดง */
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .game-container {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+    h2 {
+        font-size: 1.5em;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 1em;
+    }
+    .option-button {
+        padding: 12px 15px;
+        font-size: 1em;
+    }
+}

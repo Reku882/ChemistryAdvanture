@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เคมีผจญภัย: พิชิตบอสเคมีอินทรีย์!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>เคมีผจญภัย: พิชิตบอสเคมีอินทรีย์!</h1>
+        <div id="game-screen">
+            <div id="start-screen" class="screen active">
+                <p>คุณคือนักผจญภัยผู้กล้าหาญที่ต้องพิชิตบอสเคมีอินทรีย์ทั้ง 5! เตรียมตัวให้พร้อม!</p>
+                <button id="start-button">เริ่มการผจญภัย!</button>
+            </div>
+
+            <div id="level-screen" class="screen">
+                <h2 id="level-title"></h2>
+                <div id="boss-image"></div>
+                <p id="boss-dialogue"></p>
+                <div id="question-area">
+                    <p id="question-text"></p>
+                    <div id="options-container">
+                        <button class="option-button" data-option="A">ก) </button>
+                        <button class="option-button" data-option="B">ข) </button>
+                        <button class="option-button" data-option="C">ค) </button>
+                        <button class="option-button" data-option="D">ง) </button>
+                    </div>
+                    <p id="feedback-message"></p>
+                    <button id="next-level-button" class="hidden">ไปด่านต่อไป</button>
+                </div>
+            </div>
+
+            <div id="win-screen" class="screen">
+                <h2>คุณคือผู้พิชิต!</h2>
+                <p>ขอแสดงความยินดี! คุณได้พิชิตเหล่าบอสเคมีอินทรีย์ทั้งหมดแล้ว! คุณคือสุดยอดนักเคมี!</p>
+                <button id="restart-button">เล่นอีกครั้ง</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
